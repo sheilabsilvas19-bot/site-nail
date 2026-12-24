@@ -1,4 +1,21 @@
-body{
-    background-color:black
-    color:white
+body{ 
+    background-color:black;
+    color:white;
+}
+/* 1. Coloca os blocos principais do header lado a lado */
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: blueviolet;
+     padding: 15px 30px; /* Dá respiro nas bordas */
+}
+
+/* 2. Tira as bolinhas e coloca os links do menu na horizontal */
+header ul {
+    display: flex-box;
+    list-style: none;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
 }
